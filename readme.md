@@ -41,10 +41,10 @@ $ roslaunch bebop_teleop bebop_connection.launch font_path:="path/to/font.ttf/ot
 |   ARROW DOWN  |       Camera Down      |
 |   ARROW LEFT  |       Camera Left      |
 |   ARROW RIGHT |       Camera Right     |
-|       1       |        Inc. Speed      |
-|       2       |        Dec. Speed      |
-|       3       |     Inc. Rot. Speed    |
-|       4       |     Dec. Rot. Speed    |
+|       1       |        Dec. Speed      |
+|       2       |        Inc. Speed      |
+|       3       |     Dec. Rot. Speed    |
+|       4       |     Inc. Rot. Speed    |
 |       7       |       Start Patrol     |
 |       8       |        Stop Patrol     |
 |       0       |      Toggle Control    |
